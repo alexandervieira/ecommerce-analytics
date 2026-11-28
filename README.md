@@ -5,14 +5,16 @@
   <h3 align="center">INSTITUTO INFNET</h3>
 
   <p align="center">
-    <strong>ENGENHARIA DE COMPUTAÇÃO</strong>
-    <br>
-    <strong>ALEXANDER VIEIRA DA SILVA</strong>
-    <br>
+    <strong>GRADUAÇÃO ENGENHARIA DE COMPUTAÇÃO</strong>
+    <br>   
     <strong>PROJETO DE BLOCO: IoT e DATA SCIENCE</strong>
     <br>
     <strong>2022</strong>
   </p>
+</p>
+
+<p align="right">
+  <strong>ALEXANDER VIEIRA DA SILVA</strong>
 </p>
 
 _Fonte: [A base de dados pode ser acessada no Kaggle](https://www.kaggle.com/code/anshumoudgil/olist-ecommerce-analytics-quasi-poisson-poly-regs/)_
